@@ -1,9 +1,10 @@
 Welcome to the IconEditorSB wiki!
 
+[[https://github.com/nonkit/IconEditorSB/blob/master/img/IconEditor.PNG]]
 # Plain PPM Icon Editor in Small Basic
 This program is a plain PPM (Portable Pixmap) bitmap editor written in Microsoft Small Basic programming language. 
 
-[[https://github.com/nonkit/IconEditorSB/Home_IconEditor0_5b.PNG]]
+[[https://github.com/nonkit/IconEditorSB/blob/master/img/Home_IconEditor0_5b.PNG]]
 
 # Overview
 This project was started on Feb 13, 2015.
