@@ -5,20 +5,20 @@ Copyright (c) 2015 Nonki Takahashi.  The MIT License.
 ## Usage
 ### Commands
 #### New
-![](Users Guide_Icon Editor 0.6b.PNG)
+[[https://github.com/nonkit/IconEditorSB/blob/master/img/Users%20Guide_Icon%20Editor%200.6b.PNG]]
 #### Open
-![](Users Guide_Open.PNG)
+[[https://github.com/nonkit/IconEditorSB/blob/master/img/Users%20Guide_Open.PNG]]
 #### Save
-![](Users Guide_Save.PNG)
+[[https://github.com/nonkit/IconEditorSB/blob/master/img/Users%20Guide_Save.PNG]]
 #### Undo
-![](Users Guide_Undo.PNG)
+[[https://github.com/nonkit/IconEditorSB/blob/master/img/Users%20Guide_Undo.PNG]]
 #### Redo
-![](Users Guide_Redo.PNG)
+[[https://github.com/nonkit/IconEditorSB/blob/master/img/Users%20Guide_Redo.PNG]]
 #### Pen Color
-![](Users Guide_Pen Color.PNG)
+[[https://github.com/nonkit/IconEditorSB/blob/master/img/Users%20Guide_Pen%20Color.PNG]]
 ## Tips
 #### About PPM File
 PPM file can be opened with GIMP (GNU Image Manipulation Program).  By using GIMP, you can convert PPM file to another format files such as BMP, PNG, JPG and GIF.
-![](Users Guide_GIMP.PNG)
+[[https://github.com/nonkit/IconEditorSB/blob/master/img/Users%20Guide_GIMP.PNG]]
 
 ***
