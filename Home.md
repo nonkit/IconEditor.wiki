@@ -12,13 +12,12 @@ This project is intended following purposes.
 * to write object oriented program in Small Basic
 * to write unit test code for Small Basic program
 
-# Latest Version
+## Latest Version
 [Version 0.9b](https://iconeditorsb.codeplex.com/releases/view/621063)
 
-# Program ID
+## Program ID
 [RFT686-8](http://smallbasic.com/program/?RFT686-8)
 
-***
 # Documentation
 ## FOR USE
 * [Users Guide](Users-Guide)
