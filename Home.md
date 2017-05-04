@@ -13,10 +13,10 @@ This project is intended following purposes.
 - to write unit test code for Small Basic program
 
 ## Latest Version
-[Version 2.2b](https://github.com/nonkit/Shapes/releases/tag/v2.2b)
+[Version 0.9b](https://github.com/nonkit/IconEditor/releases/tag/v0.9b)
 
 ## Program ID
-[RFT686-8](http://smallbasic.com/program/?RFT686-8) (2.0b)
+[RFT686-8](http://smallbasic.com/program/?RFT686-8)
 
 # Documentation
 ## FOR USE
